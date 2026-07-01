@@ -1,0 +1,288 @@
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main body styling */
+body {
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Shared section labels */
+.section-label,
+.section-tag {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #b89b57;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+
+/* Navbar */
+
+/* Main navbar container */
+.nav-bar {
+  background: #f8f4f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 56px;
+}
+
+/* Website logo */
+.logo a {
+  font-family: "Tangerine", cursive;
+  font-size: 34px;
+  color: #30364F;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Navbar menu list */
+.navbarclicks {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+/* Navbar links */
+.navbarclicks li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Active and hover navbar link effect */
+.navbarclicks li a.active,
+.navbarclicks li a:hover {
+  color: #111;
+  border-bottom: 1px solid #111;
+  padding-bottom: 4px;
+}
+
+/* Login and register button container */
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+/* Shared button styles */
+.login-button,
+.register-button {
+  text-decoration: none;
+  font-size: 13px;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+
+/* Login button styling */
+.login-button {
+  color: #30364F;
+}
+
+/* Register button styling */
+.register-button {
+  background: #1d2953;
+  color: white;
+}
+
+
+/* User profile image container in navbar */
+.nav-profile-pic{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background: #f2f2f2;
+  flex-shrink: 0;
+  border: 2px solid #ece7df;
+  transition: .3s ease;
+}
+
+/* Profile image hover animation */
+.nav-profile-pic:hover{
+  transform: scale(1.05);
+}
+
+/* Actual profile image */
+.nav-profile-pic img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Default profile icon */
+.nav-profile-pic i{
+  font-size: 34px;
+  color: #6a1bb1;
+}
+
+
+/* Footer */
+
+/* Footer main container */
+.footer {
+  background: #1d2953;
+  color: #F8F4F0;
+  padding: 50px 20px 20px;
+}
+
+/* Footer content wrapper */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: auto;
+  gap: 30px;
+}
+
+/* Individual footer section */
+.footer-section {
+  flex: 1;
+  min-width: 220px;
+}
+
+/* Footer logo styling */
+.footer-logo {
+  font-family: "Tangerine", cursive;
+  font-size: 32px;
+  color: #E1D9BC;
+  margin-bottom: 10px;
+}
+
+/* Footer heading */
+.footer-section h3 {
+  margin-bottom: 10px;
+  color: #E1D9BC;
+}
+
+/* Footer paragraph text */
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+/* Footer link list */
+.footer-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Footer list items */
+.footer-section ul li {
+  margin: 6px 0;
+}
+
+/* Footer links */
+.footer-section ul li a {
+  text-decoration: none;
+  color: #F0F0DB;
+  transition: 0.3s;
+}
+
+/* Footer link hover effect */
+.footer-section ul li a:hover {
+  color: #E1D9BC;
+}
+
+
+/* Social media icon container */
+.social-icons {
+  margin-top: 10px;
+}
+
+/* Social media icons */
+.social-icons i {
+  font-size: 18px;
+  margin-right: 10px;
+  color: #F0F0DB;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Social icon hover effect */
+.social-icons i:hover {
+  color: #E1D9BC;
+}
+
+
+/* Footer bottom copyright section */
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  border-top: 1px solid #E1D9BC;
+  padding-top: 12px;
+  font-size: 14px;
+}
+
+
+/* Shared responsive styles */
+
+@media (max-width: 768px) {
+
+  /* Responsive navbar layout */
+  .nav-bar {
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px 20px;
+  }
+
+  /* Responsive navbar menu */
+  .navbarclicks {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Responsive footer padding */
+  .footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  /* Responsive payment page spacing */
+  .payment-page {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* Single column payment methods */
+  .method-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Single column card layout */
+  .card-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Reduce card padding on mobile */
+  .booking-card,
+  .services-card,
+  .payment-card,
+  .payment-methods-card,
+  .payment-summary-card {
+    padding: 18px;
+  }
+
+  /* Full width confirm button on mobile */
+  .confirm-btn {
+    width: 100%;
+    min-width: 0;
+  }
+}

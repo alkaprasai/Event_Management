@@ -1,0 +1,239 @@
+/* Authentication page background layout */
+body.auth-page {
+  height: 100vh;
+  background-color: #f3eee9;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 16px;
+}
+
+/* Login page main layout */
+body.log-page {
+  min-height: 100vh;
+  background-color: #f3eee9;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 16px;
+  overflow-x: hidden;
+}
+
+/* Close button styling */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-size: 20px;
+  color: #30364F;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Close button hover effect */
+.close-btn:hover {
+  color: #a09a85;
+}
+
+
+/* Register page heading */
+.register-box h1 {
+  font-family: "Tangerine", cursive;
+  font-size: 40px;
+  color: #30364F;
+  margin-bottom: 5px;
+}
+
+
+/* Register form alignment */
+.register-box form {
+  text-align: left;
+}
+
+
+/* Register form labels */
+.register-box form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #30364F;
+  font-weight: 600;
+}
+
+
+/* Register form input fields */
+.register-box form input {
+  font-family: inherit;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ACBAC4;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* Input focus effect */
+.register-box form input:focus {
+  border-color: #30364F;
+}
+
+
+/* Register form button */
+.register-box form button {
+  width: 100%;
+  padding: 10px;
+  background: #30364F;
+  color: #F0F0DB;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Register button hover effect */
+.register-box form button:hover {
+  background: #a09a85;
+  color: #30364F;
+  transform: translateY(-2px);
+}
+
+
+/* Bottom login text */
+.login-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #888;
+  text-align: center;
+}
+
+/* Login/Register links */
+.login-text a {
+  color: #30364F;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Link hover effect */
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+
+/* Login page layout */
+body.log-page {
+  min-height: 100vh;
+  background: #f3eee9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+
+/* Wrapper around login card */
+.login-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Login form card container */
+.login-card {
+  width: 100%;
+  max-width: 360px;
+  position: relative;
+  background: #F8F4F0;
+  padding: 38px 34px 30px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.16);
+}
+
+
+/* Login close button */
+.login-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+}
+
+
+/* Login heading */
+.login-card h1 {
+  font-family: "Tangerine", cursive;
+  font-size: 42px;
+  color: #30364F;
+  margin-bottom: 8px;
+}
+
+
+/* Login form alignment */
+.login-card form {
+  text-align: left;
+}
+
+
+/* Login form labels */
+.login-card label {
+  display: block;
+  margin-bottom: 5px;
+  color: #30364F;
+  font-weight: 600;
+}
+
+
+/* Login form input fields */
+.login-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ACBAC4;
+  border-radius: 6px;
+  outline: none;
+}
+
+
+/* Login input focus effect */
+.login-card input:focus {
+  border-color: #30364F;
+}
+
+
+/* Login button styling */
+.login-card button {
+  width: 100%;
+  padding: 10px;
+  background: #30364F;
+  color: #F0F0DB;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+/* Bottom login information text */
+.login-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #888;
+  text-align: center;
+}
+
+
+/* Login links */
+.login-text a {
+  color: #30364F;
+  text-decoration: none;
+  font-weight: 600;
+}

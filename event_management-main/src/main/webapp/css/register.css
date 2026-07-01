@@ -1,0 +1,406 @@
+/* Reset default browser styles */
+
+*,
+*::before,
+*::after {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+/* Full page height */
+
+html,
+body {
+min-height: 100%;
+height: auto;
+}
+
+
+/* Main body styling */
+
+body {
+font-family: 'Poppins', sans-serif;
+min-height: 100vh;
+position: relative;
+
+  /* FIXED SCROLL ISSUE */
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+
+/* Background blur image layer */
+
+.register-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(10px);
+  transform: scale(1.05);
+  z-index: -2;
+}
+
+
+/* White overlay blur effect */
+
+body::before {
+content: "";
+position: fixed;
+inset: 0;
+background: rgba(255, 255, 255, 0.35);
+backdrop-filter: blur(4px);
+z-index: -1;
+}
+
+
+/* Main wrapper container */
+
+.container {
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+min-height: 100vh;
+height: auto;
+padding: 40px 16px;
+}
+
+
+/* Register form card */
+
+.register-box {
+position: relative;
+width: 100%;
+max-width: 500px;
+background: #ffffff;
+border-radius: 14px;
+padding: 38px 32px 32px;
+box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+z-index: 2;
+margin: 20px 0;
+}
+
+
+/* Close button */
+.close-btn {
+position: absolute;
+top: 15px;
+right: 20px;
+font-size: 30px;
+color: black;
+text-decoration: none;
+font-weight: bold;
+z-index: 10;
+}
+
+
+/* Close button hover effect */
+
+.close-btn:hover {
+  color: red;
+}
+
+
+/* Main heading */
+
+.register-box h1 {
+  text-align: center;
+  color: #0d1b52;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  line-height: 1.25;
+}
+
+
+/* Brand text */
+
+.brand {
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 24px;
+  color: #3a3a5c;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+
+/* Profile upload section */
+
+.profile-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+
+/* Profile image circle */
+
+.profile-circle {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: #e8e0d8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+
+/* Hidden file input */
+
+#profilePicInput {
+  display: none !important;
+  visibility: hidden;
+  position: absolute;
+}
+
+
+/* Default user icon */
+
+.profile-circle .user-icon {
+  font-size: 30px;
+  color: #9e9e9e;
+  pointer-events: none;
+}
+
+
+/* Uploaded image preview */
+
+#preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+}
+
+
+/* Camera upload icon */
+
+.camera-icon {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: #8b6914;
+  color: #fff;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  pointer-events: none;
+}
+
+
+/* Upload label text */
+
+.upload-text {
+  font-size: 10px;
+  font-weight: 700;
+  color: #1b2a61;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+
+/* Form styling */
+
+form {
+  width: 100%;
+  display: block;
+}
+
+
+/* Form row */
+
+.row {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 14px;
+  width: 100%;
+}
+
+
+/* Input group */
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+
+/* Full width input group */
+
+.input-group.full {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+  width: 100%;
+}
+
+
+/* Form labels */
+
+.register-box label,
+form label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #0d1b52;
+  margin-bottom: 6px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+
+/* Input fields and select dropdown */
+
+.register-box input[type="text"],
+.register-box input[type="email"],
+.register-box input[type="password"],
+.register-box select {
+  width: 100%;
+  padding: 11px 13px;
+  border: none;
+  outline: none;
+  border-radius: 7px;
+  background: #efe8e0;
+  font-size: 13px;
+  color: #555;
+  font-family: 'Poppins', sans-serif;
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  box-shadow: none;
+}
+
+
+/* Placeholder styling */
+
+.register-box input[type="text"]::placeholder,
+.register-box input[type="email"]::placeholder,
+.register-box input[type="password"]::placeholder {
+  color: #b5a89e;
+}
+
+
+/* Select dropdown custom arrow */
+
+.register-box select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%23888' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-color: #efe8e0;
+  cursor: pointer;
+  padding-right: 32px;
+}
+
+
+/* Create account button */
+
+.create-btn {
+  display: block;
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0d1b52;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  transition: background 0.25s;
+  box-shadow: 0 6px 16px rgba(13, 27, 82, 0.18);
+}
+
+
+/* Button hover effect */
+
+.create-btn:hover {
+  background: #1a2f7a;
+}
+
+
+/* Login text section */
+
+.login-text {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 13px;
+  color: #888;
+}
+
+
+/* Login link */
+
+.login-text a {
+  color: #0d1b52;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+/* Login link hover effect */
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 540px) {
+
+  .register-box {
+    padding: 26px 16px 24px;
+  }
+
+  .register-box h1 {
+    font-size: 21px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 14px;
+  }
+}
+
+
+/* EXTRA FIX FOR SMALL LAPTOP HEIGHT */
+
+@media (max-height: 750px) {
+
+  .container {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .register-box {
+    margin-bottom: 30px;
+  }
+}
